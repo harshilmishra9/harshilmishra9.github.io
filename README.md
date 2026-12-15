@@ -1,3 +1,3 @@
-# Harshil Mishra | Portfolio
+# Harshil Mishra | Portfolio (v2)
 
-Static portfolio site. Open `index.html` in a browser, or host it free with GitHub Pages (Settings > Pages > Deploy from branch > main / root).
+Static site: `index.html`, `photo.jpg`, `certificates/`, `Harshil_Mishra_Resume.pdf`.
